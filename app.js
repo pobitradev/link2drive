@@ -1,4 +1,4 @@
-/* Link2Drive v1.0 — page logic.
+/* Link2Drive v1.1 — page logic.
  *
  * Flow: the browser owns a random owner id (localStorage). It connects
  * Google Drive once (server-side OAuth), then starts transfers with a
@@ -11,7 +11,7 @@
  */
 'use strict';
 
-var L2D_VERSION = '1.0';
+var L2D_VERSION = '1.1';
 
 /* ------------------------------- helpers ------------------------------ */
 

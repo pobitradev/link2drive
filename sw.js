@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Link2Drive service worker — v1.0
+   Link2Drive service worker — v1.1
    App shell is precached at install. Navigations are network-first (so a
    fresh deploy shows up immediately) with the cached shell as the offline
    fallback; other same-origin GETs are cache-first. /api/* is NEVER
@@ -9,7 +9,7 @@
    ========================================================================== */
 'use strict';
 
-var CACHE = 'link2drive-v1.0.0';
+var CACHE = 'link2drive-v1.1.0';
 
 var SHELL = [
   '/',
