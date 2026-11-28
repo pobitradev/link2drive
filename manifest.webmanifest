@@ -1,0 +1,1 @@
+{"background_color":"#0a0f13","description":"Paste a direct download link — the server downloads it and uploads it to your Google Drive.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"/icon.svg","type":"image/svg+xml"}],"name":"Link2Drive","scope":"/","short_name":"Link2Drive","start_url":"/","theme_color":"#0a0f13"}

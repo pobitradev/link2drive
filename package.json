@@ -1,0 +1,1 @@
+{"description":"Paste a direct download link — the server downloads it and uploads it to your Google Drive.","engines":{"node":">=18"},"name":"link2drive","private":true,"scripts":{"dev":"node tests/dev-server.mjs","test":"node tests/run-all.mjs"},"version":"1.0.0"}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="11" fill="#0C141A"/>
+  <!-- Drive-style triangle in brand green -->
+  <path d="M17.5 10h13l9 15.5L31 38H17L8.5 25.5z" fill="none" stroke="#10B981" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Down arrow: the link coming in -->
+  <path d="M24 13v13" stroke="#00E07F" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M18.5 21.5L24 27l5.5-5.5" fill="none" stroke="#00E07F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
